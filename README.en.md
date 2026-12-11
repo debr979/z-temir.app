@@ -2,19 +2,19 @@
 
 **English** · [繁體中文](README.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
 
-z-temir is a terminal for developers: tabs, projects, macros (run your usual commands with one click), environment variables, and a floating macro panel that stays on top. It runs on macOS, Windows and Linux.
+z-temir is a terminal for developers: tabs, projects, macros (run your usual commands with one click), environment variables, command history, and a floating macro panel that stays on top. It runs on macOS, Windows and Linux.
 
 ![z-temir](docs/screenshots/en/main.png)
 
-Latest version: **0.1.19**
+Latest version: **0.1.19a**
 
 | Platform | Download |
 |---|---|
-| macOS (Apple silicon M1/M2/M3…) | [z-temir-0.1.19-macos-arm64.zip](releases/0.1.19/z-temir-0.1.19-macos-arm64.zip) |
-| macOS (Intel) | [z-temir-0.1.19-macos-amd64.zip](releases/0.1.19/z-temir-0.1.19-macos-amd64.zip) |
-| Windows (x64) | [z-temir-0.1.19-windows-amd64.zip](releases/0.1.19/z-temir-0.1.19-windows-amd64.zip) |
-| Windows (ARM) | [z-temir-0.1.19-windows-arm64.zip](releases/0.1.19/z-temir-0.1.19-windows-arm64.zip) |
-| Linux (x64) | [z-temir-0.1.19-linux-amd64.tar.gz](releases/0.1.19/z-temir-0.1.19-linux-amd64.tar.gz) |
+| macOS (Apple silicon M1/M2/M3…) | [z-temir-0.1.19a-macos-arm64.zip](releases/0.1.19a/z-temir-0.1.19a-macos-arm64.zip) |
+| macOS (Intel) | [z-temir-0.1.19a-macos-amd64.zip](releases/0.1.19a/z-temir-0.1.19a-macos-amd64.zip) |
+| Windows (x64) | [z-temir-0.1.19a-windows-amd64.zip](releases/0.1.19a/z-temir-0.1.19a-windows-amd64.zip) |
+| Windows (ARM) | [z-temir-0.1.19a-windows-arm64.zip](releases/0.1.19a/z-temir-0.1.19a-windows-arm64.zip) |
+| Linux (x64) | [z-temir-0.1.19a-linux-amd64.tar.gz](releases/0.1.19a/z-temir-0.1.19a-linux-amd64.tar.gz) |
 
 Each version's folder has the files' SHA-256 checksums in `SHA256SUMS.txt`.
 
@@ -108,6 +108,20 @@ The ☰ menu can:
 
 Applying and revoking leave no command or history entry in the terminal.
 
+### History (0.1.19 and later)
+
+The clock button left of the sidebar button opens the commands run in the **current project** over the last 30 days, newest first, grouped by Today, Yesterday and date, each with its time and folder.
+
+- **Click a command** to put it in the current tab **without running it**, so you can edit it before pressing Enter. In editor mode it goes into the input box at the cursor.
+- Search at the top; ↑↓ to pick, Enter to use, Esc to close.
+- Each row has **Copy** and **Remove from History**; **Clear All** is at the top right.
+
+Only the command is kept, never its output. Commands that start with a space aren't recorded, which is handy for commands with passwords or tokens. History is kept per project, only on your computer, and entries older than 30 days are deleted automatically.
+
+For now only **zsh** (the macOS default shell) is recorded; bash, fish and PowerShell aren't yet. After updating, recording starts in new tabs.
+
+![History](docs/screenshots/en/history.png)
+
 ### Editor mode
 
 Set "Input mode" in Settings to "**Editor**" for an input box below the terminal, handy for multi-line commands:
@@ -159,6 +173,7 @@ React Native's `run-ios` opens Metro this way.
 
 ## All versions
 
+- [0.1.19a](releases/0.1.19a)
 - [0.1.19](releases/0.1.19)
 - [0.1.18](releases/0.1.18)
 - [0.1.17c](releases/0.1.17c)

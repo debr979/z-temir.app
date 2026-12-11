@@ -2,19 +2,19 @@
 
 [English](README.en.md) · **繁體中文** · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
 
-z-temir 是一個給開發者用的終端機：分頁、專案、巨集（一鍵執行常用指令）、環境變數，還有可以浮在最上層的巨集面板。支援 macOS、Windows 和 Linux。
+z-temir 是一個給開發者用的終端機：分頁、專案、巨集（一鍵執行常用指令）、環境變數、指令歷史紀錄，還有可以浮在最上層的巨集面板。支援 macOS、Windows 和 Linux。
 
 ![z-temir](docs/screenshots/zh-TW/main.png)
 
-最新版：**0.1.19**
+最新版：**0.1.19a**
 
 | 平台 | 下載 |
 |---|---|
-| macOS（Apple 晶片 M1/M2/M3…） | [z-temir-0.1.19-macos-arm64.zip](releases/0.1.19/z-temir-0.1.19-macos-arm64.zip) |
-| macOS（Intel） | [z-temir-0.1.19-macos-amd64.zip](releases/0.1.19/z-temir-0.1.19-macos-amd64.zip) |
-| Windows（x64） | [z-temir-0.1.19-windows-amd64.zip](releases/0.1.19/z-temir-0.1.19-windows-amd64.zip) |
-| Windows（ARM） | [z-temir-0.1.19-windows-arm64.zip](releases/0.1.19/z-temir-0.1.19-windows-arm64.zip) |
-| Linux（x64） | [z-temir-0.1.19-linux-amd64.tar.gz](releases/0.1.19/z-temir-0.1.19-linux-amd64.tar.gz) |
+| macOS（Apple 晶片 M1/M2/M3…） | [z-temir-0.1.19a-macos-arm64.zip](releases/0.1.19a/z-temir-0.1.19a-macos-arm64.zip) |
+| macOS（Intel） | [z-temir-0.1.19a-macos-amd64.zip](releases/0.1.19a/z-temir-0.1.19a-macos-amd64.zip) |
+| Windows（x64） | [z-temir-0.1.19a-windows-amd64.zip](releases/0.1.19a/z-temir-0.1.19a-windows-amd64.zip) |
+| Windows（ARM） | [z-temir-0.1.19a-windows-arm64.zip](releases/0.1.19a/z-temir-0.1.19a-windows-arm64.zip) |
+| Linux（x64） | [z-temir-0.1.19a-linux-amd64.tar.gz](releases/0.1.19a/z-temir-0.1.19a-linux-amd64.tar.gz) |
 
 檔案的 SHA-256 在各版本資料夾的 `SHA256SUMS.txt`。
 
@@ -108,6 +108,20 @@ z-temir 會在啟動時和之後每 6 小時檢查一次有沒有新版。有新
 
 套用和撤銷不會在終端機留下指令或歷史紀錄。
 
+### 歷史紀錄（0.1.19 以後）
+
+標題列「側邊欄」按鈕左邊的時鐘按鈕會打開**目前專案**最近 30 天執行過的指令，新的在上面，依今天、昨天、日期分組，每筆附上時間和所在資料夾。
+
+- **點一筆指令**會放進目前分頁，但**不會執行**，可以先改再按 Enter。編輯模式下會插入輸入框的游標位置。
+- 上方可以搜尋，用 ↑↓ 選、Enter 帶入，Esc 關閉。
+- 每一筆有**複製**和**從歷史紀錄移除**，右上角可以**全部清除**。
+
+只記錄指令本身，不記錄輸出結果。開頭加空白的指令不會被記錄，適合含密碼或 token 的指令。紀錄每個專案各存一份、只存在你的電腦上，超過 30 天會自動刪除。
+
+目前只支援 **zsh**（macOS 預設的 shell）；bash、fish、PowerShell 暫時不會記錄。更新後要開新分頁才會開始記錄。
+
+![歷史紀錄](docs/screenshots/zh-TW/history.png)
+
 ### 編輯模式
 
 設定的「輸入模式」改成「**編輯**」後，終端機下方會出現輸入框，方便寫多行指令：
@@ -159,6 +173,7 @@ React Native 的 `run-ios` 會用這個方式開 Metro。
 
 ## 所有版本
 
+- [0.1.19a](releases/0.1.19a)
 - [0.1.19](releases/0.1.19)
 - [0.1.18](releases/0.1.18)
 - [0.1.17c](releases/0.1.17c)

@@ -2,19 +2,19 @@
 
 [English](README.en.md) · [繁體中文](README.md) · **简体中文** · [日本語](README.ja.md)
 
-z-temir 是一个面向开发者的终端：标签页、项目、宏（一键执行常用命令）、环境变量，还有可以悬浮在最上层的宏面板。支持 macOS、Windows 和 Linux。
+z-temir 是一个面向开发者的终端：标签页、项目、宏（一键执行常用命令）、环境变量、命令历史记录，还有可以悬浮在最上层的宏面板。支持 macOS、Windows 和 Linux。
 
 ![z-temir](docs/screenshots/zh-CN/main.png)
 
-最新版：**0.1.19**
+最新版：**0.1.19a**
 
 | 平台 | 下载 |
 |---|---|
-| macOS（Apple 芯片 M1/M2/M3…） | [z-temir-0.1.19-macos-arm64.zip](releases/0.1.19/z-temir-0.1.19-macos-arm64.zip) |
-| macOS（Intel） | [z-temir-0.1.19-macos-amd64.zip](releases/0.1.19/z-temir-0.1.19-macos-amd64.zip) |
-| Windows（x64） | [z-temir-0.1.19-windows-amd64.zip](releases/0.1.19/z-temir-0.1.19-windows-amd64.zip) |
-| Windows（ARM） | [z-temir-0.1.19-windows-arm64.zip](releases/0.1.19/z-temir-0.1.19-windows-arm64.zip) |
-| Linux（x64） | [z-temir-0.1.19-linux-amd64.tar.gz](releases/0.1.19/z-temir-0.1.19-linux-amd64.tar.gz) |
+| macOS（Apple 芯片 M1/M2/M3…） | [z-temir-0.1.19a-macos-arm64.zip](releases/0.1.19a/z-temir-0.1.19a-macos-arm64.zip) |
+| macOS（Intel） | [z-temir-0.1.19a-macos-amd64.zip](releases/0.1.19a/z-temir-0.1.19a-macos-amd64.zip) |
+| Windows（x64） | [z-temir-0.1.19a-windows-amd64.zip](releases/0.1.19a/z-temir-0.1.19a-windows-amd64.zip) |
+| Windows（ARM） | [z-temir-0.1.19a-windows-arm64.zip](releases/0.1.19a/z-temir-0.1.19a-windows-arm64.zip) |
+| Linux（x64） | [z-temir-0.1.19a-linux-amd64.tar.gz](releases/0.1.19a/z-temir-0.1.19a-linux-amd64.tar.gz) |
 
 文件的 SHA-256 在各版本文件夹的 `SHA256SUMS.txt` 里。
 
@@ -108,6 +108,20 @@ z-temir 会在启动时以及之后每 6 小时检查一次新版本。有新版
 
 应用和撤销不会在终端留下命令或历史记录。
 
+### 历史记录（0.1.19 及以后）
+
+标题栏“侧边栏”按钮左边的时钟按钮会打开**当前项目**最近 30 天执行过的命令，新的在上面，按今天、昨天、日期分组，每条附带时间和所在文件夹。
+
+- **点击一条命令**会放进当前标签页，但**不会执行**，可以先修改再按 Enter。编辑模式下会插入输入框的光标位置。
+- 上方可以搜索，用 ↑↓ 选择、Enter 填入，Esc 关闭。
+- 每一条都有**复制**和**从历史记录中移除**，右上角可以**全部清除**。
+
+只记录命令本身，不记录输出结果。以空格开头的命令不会被记录，适合包含密码或 token 的命令。记录按项目分别保存、只存在你的电脑上，超过 30 天会自动删除。
+
+目前只支持 **zsh**（macOS 默认的 shell）；bash、fish、PowerShell 暂时不会记录。更新后要打开新标签页才会开始记录。
+
+![历史记录](docs/screenshots/zh-CN/history.png)
+
 ### 编辑模式
 
 把设置里的“输入模式”改成“**编辑**”后，终端下方会出现输入框，方便写多行命令：
@@ -159,6 +173,7 @@ React Native 的 `run-ios` 就是用这种方式打开 Metro 的。
 
 ## 所有版本
 
+- [0.1.19a](releases/0.1.19a)
 - [0.1.19](releases/0.1.19)
 - [0.1.18](releases/0.1.18)
 - [0.1.17c](releases/0.1.17c)

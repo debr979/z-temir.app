@@ -2,19 +2,19 @@
 
 [English](README.en.md) · [繁體中文](README.md) · [简体中文](README.zh-CN.md) · **日本語**
 
-z-temir は開発者向けのターミナルです。タブ、プロジェクト、マクロ（よく使うコマンドをワンクリックで実行）、環境変数、常に最前面に表示できるマクロパネルを備えています。macOS、Windows、Linux に対応しています。
+z-temir は開発者向けのターミナルです。タブ、プロジェクト、マクロ（よく使うコマンドをワンクリックで実行）、環境変数、コマンド履歴、常に最前面に表示できるマクロパネルを備えています。macOS、Windows、Linux に対応しています。
 
 ![z-temir](docs/screenshots/ja/main.png)
 
-最新バージョン：**0.1.19**
+最新バージョン：**0.1.19a**
 
 | プラットフォーム | ダウンロード |
 |---|---|
-| macOS（Apple シリコン M1/M2/M3…） | [z-temir-0.1.19-macos-arm64.zip](releases/0.1.19/z-temir-0.1.19-macos-arm64.zip) |
-| macOS（Intel） | [z-temir-0.1.19-macos-amd64.zip](releases/0.1.19/z-temir-0.1.19-macos-amd64.zip) |
-| Windows（x64） | [z-temir-0.1.19-windows-amd64.zip](releases/0.1.19/z-temir-0.1.19-windows-amd64.zip) |
-| Windows（ARM） | [z-temir-0.1.19-windows-arm64.zip](releases/0.1.19/z-temir-0.1.19-windows-arm64.zip) |
-| Linux（x64） | [z-temir-0.1.19-linux-amd64.tar.gz](releases/0.1.19/z-temir-0.1.19-linux-amd64.tar.gz) |
+| macOS（Apple シリコン M1/M2/M3…） | [z-temir-0.1.19a-macos-arm64.zip](releases/0.1.19a/z-temir-0.1.19a-macos-arm64.zip) |
+| macOS（Intel） | [z-temir-0.1.19a-macos-amd64.zip](releases/0.1.19a/z-temir-0.1.19a-macos-amd64.zip) |
+| Windows（x64） | [z-temir-0.1.19a-windows-amd64.zip](releases/0.1.19a/z-temir-0.1.19a-windows-amd64.zip) |
+| Windows（ARM） | [z-temir-0.1.19a-windows-arm64.zip](releases/0.1.19a/z-temir-0.1.19a-windows-arm64.zip) |
+| Linux（x64） | [z-temir-0.1.19a-linux-amd64.tar.gz](releases/0.1.19a/z-temir-0.1.19a-linux-amd64.tar.gz) |
 
 各バージョンのフォルダにある `SHA256SUMS.txt` に、ファイルの SHA-256 が載っています。
 
@@ -108,6 +108,20 @@ z-temir は起動時と、その後 6 時間ごとに新しいバージョンを
 
 適用と取り消しは、ターミナルにコマンドや履歴を残しません。
 
+### 履歴（0.1.19 以降）
+
+タイトルバーの「サイドバー」ボタンの左にある時計ボタンで、**現在のプロジェクト**で直近 30 日間に実行したコマンドを表示します。新しいものが上で、今日・昨日・日付ごとにまとまり、それぞれ時刻とフォルダが付きます。
+
+- **コマンドをクリック**すると現在のタブに入力されますが、**実行はされません**。編集してから Enter を押せます。エディタモードでは入力欄のカーソル位置に挿入されます。
+- 上部で検索でき、↑↓ で選んで Enter で入力、Esc で閉じます。
+- 各行に**コピー**と**履歴から削除**、右上に**すべて消去**があります。
+
+記録するのはコマンドだけで、出力は保存しません。先頭にスペースを入れたコマンドは記録されないので、パスワードやトークンを含むコマンドに使えます。履歴はプロジェクトごとに自分のコンピュータにだけ保存され、30 日を過ぎると自動で削除されます。
+
+現在は **zsh**（macOS の標準シェル）のみ対応で、bash、fish、PowerShell ではまだ記録されません。アップデート後は新しいタブから記録が始まります。
+
+![履歴](docs/screenshots/ja/history.png)
+
 ### エディタモード
 
 設定の「入力モード」を「**エディタ**」にすると、ターミナルの下に入力欄が表示され、複数行のコマンドを書きやすくなります：
@@ -159,6 +173,7 @@ React Native の `run-ios` はこの方法で Metro を開きます。
 
 ## すべてのバージョン
 
+- [0.1.19a](releases/0.1.19a)
 - [0.1.19](releases/0.1.19)
 - [0.1.18](releases/0.1.18)
 - [0.1.17c](releases/0.1.17c)
