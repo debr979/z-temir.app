@@ -6,15 +6,15 @@ z-temir は開発者向けのターミナルです。タブ、プロジェクト
 
 ![z-temir](docs/screenshots/ja/main.png)
 
-最新バージョン：**0.1.18**
+最新バージョン：**0.1.19**
 
 | プラットフォーム | ダウンロード |
 |---|---|
-| macOS（Apple シリコン M1/M2/M3…） | [z-temir-0.1.18-macos-arm64.zip](releases/0.1.18/z-temir-0.1.18-macos-arm64.zip) |
-| macOS（Intel） | [z-temir-0.1.18-macos-amd64.zip](releases/0.1.18/z-temir-0.1.18-macos-amd64.zip) |
-| Windows（x64） | [z-temir-0.1.18-windows-amd64.zip](releases/0.1.18/z-temir-0.1.18-windows-amd64.zip) |
-| Windows（ARM） | [z-temir-0.1.18-windows-arm64.zip](releases/0.1.18/z-temir-0.1.18-windows-arm64.zip) |
-| Linux（x64） | [z-temir-0.1.18-linux-amd64.tar.gz](releases/0.1.18/z-temir-0.1.18-linux-amd64.tar.gz) |
+| macOS（Apple シリコン M1/M2/M3…） | [z-temir-0.1.19-macos-arm64.zip](releases/0.1.19/z-temir-0.1.19-macos-arm64.zip) |
+| macOS（Intel） | [z-temir-0.1.19-macos-amd64.zip](releases/0.1.19/z-temir-0.1.19-macos-amd64.zip) |
+| Windows（x64） | [z-temir-0.1.19-windows-amd64.zip](releases/0.1.19/z-temir-0.1.19-windows-amd64.zip) |
+| Windows（ARM） | [z-temir-0.1.19-windows-arm64.zip](releases/0.1.19/z-temir-0.1.19-windows-arm64.zip) |
+| Linux（x64） | [z-temir-0.1.19-linux-amd64.tar.gz](releases/0.1.19/z-temir-0.1.19-linux-amd64.tar.gz) |
 
 各バージョンのフォルダにある `SHA256SUMS.txt` に、ファイルの SHA-256 が載っています。
 
@@ -159,5 +159,6 @@ React Native の `run-ios` はこの方法で Metro を開きます。
 
 ## すべてのバージョン
 
+- [0.1.19](releases/0.1.19)
 - [0.1.18](releases/0.1.18)
 - [0.1.17c](releases/0.1.17c)
