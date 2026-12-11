@@ -6,15 +6,15 @@ z-temir 是一個給開發者用的終端機：分頁、專案、巨集（一鍵
 
 ![z-temir](docs/screenshots/zh-TW/main.png)
 
-最新版：**0.1.19a**
+最新版：**0.1.20**
 
 | 平台 | 下載 |
 |---|---|
-| macOS（Apple 晶片 M1/M2/M3…） | [z-temir-0.1.19a-macos-arm64.zip](releases/0.1.19a/z-temir-0.1.19a-macos-arm64.zip) |
-| macOS（Intel） | [z-temir-0.1.19a-macos-amd64.zip](releases/0.1.19a/z-temir-0.1.19a-macos-amd64.zip) |
-| Windows（x64） | [z-temir-0.1.19a-windows-amd64.zip](releases/0.1.19a/z-temir-0.1.19a-windows-amd64.zip) |
-| Windows（ARM） | [z-temir-0.1.19a-windows-arm64.zip](releases/0.1.19a/z-temir-0.1.19a-windows-arm64.zip) |
-| Linux（x64） | [z-temir-0.1.19a-linux-amd64.tar.gz](releases/0.1.19a/z-temir-0.1.19a-linux-amd64.tar.gz) |
+| macOS（Apple 晶片 M1/M2/M3…） | [z-temir-0.1.20-macos-arm64.zip](releases/0.1.20/z-temir-0.1.20-macos-arm64.zip) |
+| macOS（Intel） | [z-temir-0.1.20-macos-amd64.zip](releases/0.1.20/z-temir-0.1.20-macos-amd64.zip) |
+| Windows（x64） | [z-temir-0.1.20-windows-amd64.zip](releases/0.1.20/z-temir-0.1.20-windows-amd64.zip) |
+| Windows（ARM） | [z-temir-0.1.20-windows-arm64.zip](releases/0.1.20/z-temir-0.1.20-windows-arm64.zip) |
+| Linux（x64） | [z-temir-0.1.20-linux-amd64.tar.gz](releases/0.1.20/z-temir-0.1.20-linux-amd64.tar.gz) |
 
 檔案的 SHA-256 在各版本資料夾的 `SHA256SUMS.txt`。
 
@@ -137,6 +137,8 @@ z-temir 會在啟動時和之後每 6 小時檢查一次有沒有新版。有新
 
 面板的巨集會在主視窗目前的分頁執行，確認和 git 提醒的規則跟側邊欄一樣。
 
+巨集下方的「**分頁**」列出目前專案的所有分頁（綠點代表有指令在跑）。點一個分頁，主視窗的目前分頁就會換成它（主視窗留在背景，不會跳出來），右邊也會改成顯示它的輸出，先帶出最近幾行。之後從面板執行的巨集都會在這個分頁跑。（0.1.20 以後）
+
 ![浮動巨集面板](docs/screenshots/zh-TW/float.png)
 
 ### 外觀
@@ -173,6 +175,7 @@ React Native 的 `run-ios` 會用這個方式開 Metro。
 
 ## 所有版本
 
+- [0.1.20](releases/0.1.20)
 - [0.1.19a](releases/0.1.19a)
 - [0.1.19](releases/0.1.19)
 - [0.1.18](releases/0.1.18)

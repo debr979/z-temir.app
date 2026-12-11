@@ -1,11 +1,11 @@
 {
-  "version": "0.1.19a",
+  "version": "0.1.20",
   "files": [
     "SHA256SUMS.txt",
-    "z-temir-0.1.19a-linux-amd64.tar.gz",
-    "z-temir-0.1.19a-macos-amd64.zip",
-    "z-temir-0.1.19a-macos-arm64.zip",
-    "z-temir-0.1.19a-windows-amd64.zip",
-    "z-temir-0.1.19a-windows-arm64.zip"
+    "z-temir-0.1.20-linux-amd64.tar.gz",
+    "z-temir-0.1.20-macos-amd64.zip",
+    "z-temir-0.1.20-macos-arm64.zip",
+    "z-temir-0.1.20-windows-amd64.zip",
+    "z-temir-0.1.20-windows-arm64.zip"
   ]
 }

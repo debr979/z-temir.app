@@ -6,15 +6,15 @@ z-temir is a terminal for developers: tabs, projects, macros (run your usual com
 
 ![z-temir](docs/screenshots/en/main.png)
 
-Latest version: **0.1.19a**
+Latest version: **0.1.20**
 
 | Platform | Download |
 |---|---|
-| macOS (Apple silicon M1/M2/M3…) | [z-temir-0.1.19a-macos-arm64.zip](releases/0.1.19a/z-temir-0.1.19a-macos-arm64.zip) |
-| macOS (Intel) | [z-temir-0.1.19a-macos-amd64.zip](releases/0.1.19a/z-temir-0.1.19a-macos-amd64.zip) |
-| Windows (x64) | [z-temir-0.1.19a-windows-amd64.zip](releases/0.1.19a/z-temir-0.1.19a-windows-amd64.zip) |
-| Windows (ARM) | [z-temir-0.1.19a-windows-arm64.zip](releases/0.1.19a/z-temir-0.1.19a-windows-arm64.zip) |
-| Linux (x64) | [z-temir-0.1.19a-linux-amd64.tar.gz](releases/0.1.19a/z-temir-0.1.19a-linux-amd64.tar.gz) |
+| macOS (Apple silicon M1/M2/M3…) | [z-temir-0.1.20-macos-arm64.zip](releases/0.1.20/z-temir-0.1.20-macos-arm64.zip) |
+| macOS (Intel) | [z-temir-0.1.20-macos-amd64.zip](releases/0.1.20/z-temir-0.1.20-macos-amd64.zip) |
+| Windows (x64) | [z-temir-0.1.20-windows-amd64.zip](releases/0.1.20/z-temir-0.1.20-windows-amd64.zip) |
+| Windows (ARM) | [z-temir-0.1.20-windows-arm64.zip](releases/0.1.20/z-temir-0.1.20-windows-arm64.zip) |
+| Linux (x64) | [z-temir-0.1.20-linux-amd64.tar.gz](releases/0.1.20/z-temir-0.1.20-linux-amd64.tar.gz) |
 
 Each version's folder has the files' SHA-256 checksums in `SHA256SUMS.txt`.
 
@@ -137,6 +137,8 @@ Turn on "**Floating macro panel**" in Settings for a small window that stays on 
 
 The panel's macros run in the main window's current tab, and they ask before running the same way as in the sidebar.
 
+Under the macros, **Tabs** lists the current project's tabs (green dot = a command is running). Click one to make it the main window's current tab — the main window stays in the background — and to show its output on the right, starting with its last lines. Macros from the panel then run there. (0.1.20 and later)
+
 ![Floating macro panel](docs/screenshots/en/float.png)
 
 ### Appearance
@@ -173,6 +175,7 @@ React Native's `run-ios` opens Metro this way.
 
 ## All versions
 
+- [0.1.20](releases/0.1.20)
 - [0.1.19a](releases/0.1.19a)
 - [0.1.19](releases/0.1.19)
 - [0.1.18](releases/0.1.18)

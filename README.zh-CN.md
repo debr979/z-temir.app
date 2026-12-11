@@ -6,15 +6,15 @@ z-temir 是一个面向开发者的终端：标签页、项目、宏（一键执
 
 ![z-temir](docs/screenshots/zh-CN/main.png)
 
-最新版：**0.1.19a**
+最新版：**0.1.20**
 
 | 平台 | 下载 |
 |---|---|
-| macOS（Apple 芯片 M1/M2/M3…） | [z-temir-0.1.19a-macos-arm64.zip](releases/0.1.19a/z-temir-0.1.19a-macos-arm64.zip) |
-| macOS（Intel） | [z-temir-0.1.19a-macos-amd64.zip](releases/0.1.19a/z-temir-0.1.19a-macos-amd64.zip) |
-| Windows（x64） | [z-temir-0.1.19a-windows-amd64.zip](releases/0.1.19a/z-temir-0.1.19a-windows-amd64.zip) |
-| Windows（ARM） | [z-temir-0.1.19a-windows-arm64.zip](releases/0.1.19a/z-temir-0.1.19a-windows-arm64.zip) |
-| Linux（x64） | [z-temir-0.1.19a-linux-amd64.tar.gz](releases/0.1.19a/z-temir-0.1.19a-linux-amd64.tar.gz) |
+| macOS（Apple 芯片 M1/M2/M3…） | [z-temir-0.1.20-macos-arm64.zip](releases/0.1.20/z-temir-0.1.20-macos-arm64.zip) |
+| macOS（Intel） | [z-temir-0.1.20-macos-amd64.zip](releases/0.1.20/z-temir-0.1.20-macos-amd64.zip) |
+| Windows（x64） | [z-temir-0.1.20-windows-amd64.zip](releases/0.1.20/z-temir-0.1.20-windows-amd64.zip) |
+| Windows（ARM） | [z-temir-0.1.20-windows-arm64.zip](releases/0.1.20/z-temir-0.1.20-windows-arm64.zip) |
+| Linux（x64） | [z-temir-0.1.20-linux-amd64.tar.gz](releases/0.1.20/z-temir-0.1.20-linux-amd64.tar.gz) |
 
 文件的 SHA-256 在各版本文件夹的 `SHA256SUMS.txt` 里。
 
@@ -137,6 +137,8 @@ z-temir 会在启动时以及之后每 6 小时检查一次新版本。有新版
 
 面板里的宏会在主窗口的当前标签页执行，确认和 git 提醒的规则和侧边栏一样。
 
+宏下方的“**标签页**”列出当前项目的所有标签页（绿点表示有命令在运行）。点击一个标签页，主窗口的当前标签页就会换成它（主窗口留在后台，不会跳出来），右边也会改为显示它的输出，先带出最近几行。之后从面板执行的宏都会在这个标签页运行。（0.1.20 及以后）
+
 ![浮动宏面板](docs/screenshots/zh-CN/float.png)
 
 ### 外观
@@ -173,6 +175,7 @@ React Native 的 `run-ios` 就是用这种方式打开 Metro 的。
 
 ## 所有版本
 
+- [0.1.20](releases/0.1.20)
 - [0.1.19a](releases/0.1.19a)
 - [0.1.19](releases/0.1.19)
 - [0.1.18](releases/0.1.18)

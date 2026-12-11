@@ -6,15 +6,15 @@ z-temir は開発者向けのターミナルです。タブ、プロジェクト
 
 ![z-temir](docs/screenshots/ja/main.png)
 
-最新バージョン：**0.1.19a**
+最新バージョン：**0.1.20**
 
 | プラットフォーム | ダウンロード |
 |---|---|
-| macOS（Apple シリコン M1/M2/M3…） | [z-temir-0.1.19a-macos-arm64.zip](releases/0.1.19a/z-temir-0.1.19a-macos-arm64.zip) |
-| macOS（Intel） | [z-temir-0.1.19a-macos-amd64.zip](releases/0.1.19a/z-temir-0.1.19a-macos-amd64.zip) |
-| Windows（x64） | [z-temir-0.1.19a-windows-amd64.zip](releases/0.1.19a/z-temir-0.1.19a-windows-amd64.zip) |
-| Windows（ARM） | [z-temir-0.1.19a-windows-arm64.zip](releases/0.1.19a/z-temir-0.1.19a-windows-arm64.zip) |
-| Linux（x64） | [z-temir-0.1.19a-linux-amd64.tar.gz](releases/0.1.19a/z-temir-0.1.19a-linux-amd64.tar.gz) |
+| macOS（Apple シリコン M1/M2/M3…） | [z-temir-0.1.20-macos-arm64.zip](releases/0.1.20/z-temir-0.1.20-macos-arm64.zip) |
+| macOS（Intel） | [z-temir-0.1.20-macos-amd64.zip](releases/0.1.20/z-temir-0.1.20-macos-amd64.zip) |
+| Windows（x64） | [z-temir-0.1.20-windows-amd64.zip](releases/0.1.20/z-temir-0.1.20-windows-amd64.zip) |
+| Windows（ARM） | [z-temir-0.1.20-windows-arm64.zip](releases/0.1.20/z-temir-0.1.20-windows-arm64.zip) |
+| Linux（x64） | [z-temir-0.1.20-linux-amd64.tar.gz](releases/0.1.20/z-temir-0.1.20-linux-amd64.tar.gz) |
 
 各バージョンのフォルダにある `SHA256SUMS.txt` に、ファイルの SHA-256 が載っています。
 
@@ -137,6 +137,8 @@ z-temir は起動時と、その後 6 時間ごとに新しいバージョンを
 
 パネルのマクロはメインウィンドウの現在のタブで実行され、確認と git チェックのルールはサイドバーと同じです。
 
+マクロの下の「**タブ**」には現在のプロジェクトのタブが並びます（緑の点はコマンド実行中）。タブをクリックするとメインウィンドウの現在のタブが切り替わり（メインウィンドウは背面のまま）、右側にそのタブの出力が直近の数行から表示されます。以降、パネルのマクロはそのタブで実行されます。（0.1.20 以降）
+
 ![フローティングマクロパネル](docs/screenshots/ja/float.png)
 
 ### 外観
@@ -173,6 +175,7 @@ React Native の `run-ios` はこの方法で Metro を開きます。
 
 ## すべてのバージョン
 
+- [0.1.20](releases/0.1.20)
 - [0.1.19a](releases/0.1.19a)
 - [0.1.19](releases/0.1.19)
 - [0.1.18](releases/0.1.18)
