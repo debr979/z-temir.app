@@ -6,15 +6,15 @@ z-temir 是一个面向开发者的终端：标签页、项目、宏（一键执
 
 ![z-temir](docs/screenshots/zh-CN/main.png)
 
-最新版：**0.1.20**
+最新版：**0.1.21**
 
 | 平台 | 下载 |
 |---|---|
-| macOS（Apple 芯片 M1/M2/M3…） | [z-temir-0.1.20-macos-arm64.zip](releases/0.1.20/z-temir-0.1.20-macos-arm64.zip) |
-| macOS（Intel） | [z-temir-0.1.20-macos-amd64.zip](releases/0.1.20/z-temir-0.1.20-macos-amd64.zip) |
-| Windows（x64） | [z-temir-0.1.20-windows-amd64.zip](releases/0.1.20/z-temir-0.1.20-windows-amd64.zip) |
-| Windows（ARM） | [z-temir-0.1.20-windows-arm64.zip](releases/0.1.20/z-temir-0.1.20-windows-arm64.zip) |
-| Linux（x64） | [z-temir-0.1.20-linux-amd64.tar.gz](releases/0.1.20/z-temir-0.1.20-linux-amd64.tar.gz) |
+| macOS（Apple 芯片 M1/M2/M3…） | [z-temir-0.1.21-macos-arm64.zip](releases/0.1.21/z-temir-0.1.21-macos-arm64.zip) |
+| macOS（Intel） | [z-temir-0.1.21-macos-amd64.zip](releases/0.1.21/z-temir-0.1.21-macos-amd64.zip) |
+| Windows（x64） | [z-temir-0.1.21-windows-amd64.zip](releases/0.1.21/z-temir-0.1.21-windows-amd64.zip) |
+| Windows（ARM） | [z-temir-0.1.21-windows-arm64.zip](releases/0.1.21/z-temir-0.1.21-windows-arm64.zip) |
+| Linux（x64） | [z-temir-0.1.21-linux-amd64.tar.gz](releases/0.1.21/z-temir-0.1.21-linux-amd64.tar.gz) |
 
 文件的 SHA-256 在各版本文件夹的 `SHA256SUMS.txt` 里。
 
@@ -175,6 +175,7 @@ React Native 的 `run-ios` 就是用这种方式打开 Metro 的。
 
 ## 所有版本
 
+- [0.1.21](releases/0.1.21)
 - [0.1.20](releases/0.1.20)
 - [0.1.19a](releases/0.1.19a)
 - [0.1.19](releases/0.1.19)
