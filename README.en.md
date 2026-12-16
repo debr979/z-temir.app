@@ -6,15 +6,15 @@ z-temir is a terminal for developers: tabs, projects, macros (run your usual com
 
 ![z-temir](docs/screenshots/en/main.png)
 
-Latest version: **0.1.21**
+Latest version: **0.1.22**
 
 | Platform | Download |
 |---|---|
-| macOS (Apple silicon M1/M2/M3…) | [z-temir-0.1.21-macos-arm64.zip](releases/0.1.21/z-temir-0.1.21-macos-arm64.zip) |
-| macOS (Intel) | [z-temir-0.1.21-macos-amd64.zip](releases/0.1.21/z-temir-0.1.21-macos-amd64.zip) |
-| Windows (x64) | [z-temir-0.1.21-windows-amd64.zip](releases/0.1.21/z-temir-0.1.21-windows-amd64.zip) |
-| Windows (ARM) | [z-temir-0.1.21-windows-arm64.zip](releases/0.1.21/z-temir-0.1.21-windows-arm64.zip) |
-| Linux (x64) | [z-temir-0.1.21-linux-amd64.tar.gz](releases/0.1.21/z-temir-0.1.21-linux-amd64.tar.gz) |
+| macOS (Apple silicon M1/M2/M3…) | [z-temir-0.1.22-macos-arm64.zip](releases/0.1.22/z-temir-0.1.22-macos-arm64.zip) |
+| macOS (Intel) | [z-temir-0.1.22-macos-amd64.zip](releases/0.1.22/z-temir-0.1.22-macos-amd64.zip) |
+| Windows (x64) | [z-temir-0.1.22-windows-amd64.zip](releases/0.1.22/z-temir-0.1.22-windows-amd64.zip) |
+| Windows (ARM) | [z-temir-0.1.22-windows-arm64.zip](releases/0.1.22/z-temir-0.1.22-windows-arm64.zip) |
+| Linux (x64) | [z-temir-0.1.22-linux-amd64.tar.gz](releases/0.1.22/z-temir-0.1.22-linux-amd64.tar.gz) |
 
 Each version's folder has the files' SHA-256 checksums in `SHA256SUMS.txt`.
 
@@ -175,6 +175,7 @@ React Native's `run-ios` opens Metro this way.
 
 ## All versions
 
+- [0.1.22](releases/0.1.22)
 - [0.1.21](releases/0.1.21)
 - [0.1.20](releases/0.1.20)
 - [0.1.19a](releases/0.1.19a)
