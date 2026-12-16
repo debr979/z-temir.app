@@ -6,15 +6,15 @@ z-temir 是一個給開發者用的終端機：分頁、專案、巨集（一鍵
 
 ![z-temir](docs/screenshots/zh-TW/main.png)
 
-最新版：**0.1.22**
+最新版：**0.1.22a**
 
 | 平台 | 下載 |
 |---|---|
-| macOS（Apple 晶片 M1/M2/M3…） | [z-temir-0.1.22-macos-arm64.zip](releases/0.1.22/z-temir-0.1.22-macos-arm64.zip) |
-| macOS（Intel） | [z-temir-0.1.22-macos-amd64.zip](releases/0.1.22/z-temir-0.1.22-macos-amd64.zip) |
-| Windows（x64） | [z-temir-0.1.22-windows-amd64.zip](releases/0.1.22/z-temir-0.1.22-windows-amd64.zip) |
-| Windows（ARM） | [z-temir-0.1.22-windows-arm64.zip](releases/0.1.22/z-temir-0.1.22-windows-arm64.zip) |
-| Linux（x64） | [z-temir-0.1.22-linux-amd64.tar.gz](releases/0.1.22/z-temir-0.1.22-linux-amd64.tar.gz) |
+| macOS（Apple 晶片 M1/M2/M3…） | [z-temir-0.1.22a-macos-arm64.zip](releases/0.1.22a/z-temir-0.1.22a-macos-arm64.zip) |
+| macOS（Intel） | [z-temir-0.1.22a-macos-amd64.zip](releases/0.1.22a/z-temir-0.1.22a-macos-amd64.zip) |
+| Windows（x64） | [z-temir-0.1.22a-windows-amd64.zip](releases/0.1.22a/z-temir-0.1.22a-windows-amd64.zip) |
+| Windows（ARM） | [z-temir-0.1.22a-windows-arm64.zip](releases/0.1.22a/z-temir-0.1.22a-windows-arm64.zip) |
+| Linux（x64） | [z-temir-0.1.22a-linux-amd64.tar.gz](releases/0.1.22a/z-temir-0.1.22a-linux-amd64.tar.gz) |
 
 檔案的 SHA-256 在各版本資料夾的 `SHA256SUMS.txt`。
 
@@ -190,6 +190,7 @@ React Native 的 `run-ios` 會用這個方式開 Metro。
 
 ## 所有版本
 
+- [0.1.22a](releases/0.1.22a)
 - [0.1.22](releases/0.1.22)
 - [0.1.21](releases/0.1.21)
 - [0.1.20](releases/0.1.20)
