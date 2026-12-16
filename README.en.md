@@ -32,15 +32,15 @@ z-temir checks for a new version at startup and every 6 hours after that. When t
 
 ![New version](docs/screenshots/en/update.png)
 
-Click it and confirm, and z-temir:
+Click it, and z-temir:
 
-1. downloads the package for your computer;
+1. downloads the package for your computer (the button shows the progress; keep working, nothing closes);
 2. checks it against `SHA256SUMS.txt` and stops if it doesn't match;
-3. replaces itself with the new version and reopens.
+3. asks whether to **restart now**. "Restart Now" swaps in the new version and reopens; "Cancel" turns the button green, "**Restart to Update to x.y.z**", which restarts when you click it. You don't have to restart at all: quit z-temir whenever you like and it opens as the new version next time. (0.1.21 and later; older versions restart right away)
 
 Notes:
 
-- When it reopens, **all tabs close** and running commands stop, so save your work first.
+- When it restarts, **all tabs close** and running commands stop, so save your work first.
 - To check right away, open Settings (⚙ at the top right) and click "**Check for Updates**" at the bottom.
 - A new version shows up a few minutes after its release (GitHub's cache).
 - z-temir needs write access to the folder it is in. On macOS, in Applications, that means an administrator account.
@@ -139,7 +139,22 @@ The panel's macros run in the main window's current tab, and they ask before run
 
 Under the macros, **Tabs** lists the current project's tabs (green dot = a command is running). Click one to make it the main window's current tab — the main window stays in the background — and to show its output on the right, starting with its last lines. Macros from the panel then run there. (0.1.20 and later)
 
+The **‹** at the output's top right folds the output away to the left, leaving the macros and tabs, and the window narrows; the stop button stays. **›** unfolds it to its earlier width. The panel takes the colours chosen in Settings. (0.1.21 and later)
+
 ![Floating macro panel](docs/screenshots/en/float.png)
+
+### Menu bar icon (macOS, 0.1.22 and later)
+
+While z-temir runs, a black-and-white **Z_** sits in the menu bar at the top of the screen. Its menu has:
+
+- **Show z-temir**: brings the main window to the front;
+- **Macros ›**: the current project's macros, each folder opening to the side with "Run All" first. They run in the current tab without bringing up the main window; it only comes forward when a macro asks before running or warns about uncommitted changes;
+- **Tabs ›**: the current project's tabs (green dot = a command is running, check = current tab); click one to switch to it and show the main window; New Tab at the bottom;
+- **Stop**: Ctrl-C to the current tab while a command runs there;
+- **New version** / **Restart to Update**: only when there is one, same as the button in the title row;
+- **Quit z-temir**.
+
+If you don't want it, turn off "**Menu bar icon**" in Settings.
 
 ### Appearance
 
