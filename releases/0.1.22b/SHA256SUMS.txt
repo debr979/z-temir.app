@@ -1,0 +1,5 @@
+04cbbf09b82bf006c05818a2911d76b8e13d4689fce73c8ba0fc889e9bff5e44  z-temir-0.1.22b-linux-amd64.tar.gz
+004f9de611448a36d4a2fde2cb8704cf86598401ef8a582b754d5239485149a7  z-temir-0.1.22b-macos-amd64.zip
+0be765905e8ed255506781fc603da9d2e211495485384677db95a025d4485da3  z-temir-0.1.22b-macos-arm64.zip
+cbd16f738c71d055bfc85614a4eba3bcf51356631fd9ea45a90b2f4efce02e95  z-temir-0.1.22b-windows-amd64.zip
+5ef9e0ea583e471cabab45ef1df7bb7eb729e2a8be63e3c8d1eb7473fb0d1d10  z-temir-0.1.22b-windows-arm64.zip

@@ -1,11 +1,11 @@
 {
-  "version": "0.1.22a",
+  "version": "0.1.22b",
   "files": [
     "SHA256SUMS.txt",
-    "z-temir-0.1.22a-linux-amd64.tar.gz",
-    "z-temir-0.1.22a-macos-amd64.zip",
-    "z-temir-0.1.22a-macos-arm64.zip",
-    "z-temir-0.1.22a-windows-amd64.zip",
-    "z-temir-0.1.22a-windows-arm64.zip"
+    "z-temir-0.1.22b-linux-amd64.tar.gz",
+    "z-temir-0.1.22b-macos-amd64.zip",
+    "z-temir-0.1.22b-macos-arm64.zip",
+    "z-temir-0.1.22b-windows-amd64.zip",
+    "z-temir-0.1.22b-windows-arm64.zip"
   ]
 }
